@@ -45,21 +45,32 @@ In this challenge, I will solve **150 LeetCode problems** using **Java** languag
 ```bash
 DSA-2026-Challenge/
 │
-├── Day-01/
-│   ├── Question1.java
-│   ├── Question2.java
-│   ├── Question3.java
-│   └── notes.md
-│
-├── Day-02/
-│   ├── Question1.java
-│   ├── Question2.java
-│   ├── Question3.java
-│   └── notes.md
-│
-├── Resources/
-│   ├── TimeComplexity.md
-│   ├── Patterns.md
-│   └── RevisionNotes.md
-│
-└── README.md
+└── Leetcode150_problems/
+    │
+    ├── Day_01/
+    │   ├── Question1.java
+    │   ├── Question2.java
+    │   ├── Question3.java
+    │   └── notes.md
+    │
+    ├── Day_02/
+    │   ├── Question1.java
+    │   ├── Question2.java
+    │   ├── Question3.java
+    │   └── notes.md
+    │
+    ├── Day_03/
+    │   ├── Question1.java
+    │   ├── Question2.java
+    │   ├── Question3.java
+    │   └── notes.md
+    │
+    ├── Resources/
+    │   ├── TimeComplexity.md
+    │   ├── DSA_Patterns.md
+    │   ├── RevisionNotes.md
+    │   └── InterviewQuestions.md
+    │
+    ├── ProgressTracker.md
+    │
+    └── README.md
